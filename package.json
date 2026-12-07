@@ -15,7 +15,7 @@
     "singleQuote": true
   },
   "dependencies": {
-    "@portabletext/react": "3.0.4",
+    "@portabletext/react": "4.0.3",
     "@sanity/client": "6.1.7",
     "@sanity/demo": "1.0.2",
     "@sanity/image-url": "1.0.2",
